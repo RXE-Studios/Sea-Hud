@@ -1,0 +1,23 @@
+{
+ "schemaVersion": 1,
+ "id": "abysshud",
+ "version": "0.1.0",
+ "name": "Abyss HUD",
+ "description": "Ocean-themed PvP HUD with keyboard camera control",
+ "authors": [
+  "RXE Studios"
+ ],
+ "environment": "client",
+ "entrypoints": {
+  "client": [
+   "com.rxe.abysshud.AbyssHud"
+  ]
+ },
+ "depends": {
+  "minecraft": "1.21.11",
+  "fabricloader": ">=0.18.1",
+  "fabric-api": "*",
+  "java": ">=21"
+ },
+ "license": "MIT"
+}
